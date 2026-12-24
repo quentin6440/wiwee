@@ -16,6 +16,7 @@ void setup()
 
     initHead();
     initMotor();
+    initServo();
     initDisplay();
 
     Serial.println("[READY] Manual head control enabled");
